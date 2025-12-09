@@ -1,0 +1,14 @@
+path: /home/cavila/ferxxoproject/data
+
+train: images/train
+val: images/val
+
+names:
+  0: water
+
+roboflow:
+  workspace: carlos-avila
+  project: my-first-project-58d0s
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/carlos-avila/my-first-project-58d0s/dataset/1
